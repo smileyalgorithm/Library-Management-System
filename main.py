@@ -328,12 +328,3 @@ while True:
 
 cursor.close()
 connection.close()
-
-
-
-# APIS
-# JSON
-
-# BASIC FETCHING OF API GET REQUEST |ABSOLUTE BEGINNER LEVEL 
-
-# https://dummyjson.com/docs/comments
